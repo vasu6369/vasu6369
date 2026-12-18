@@ -66,8 +66,8 @@
 ## 📡 RECENT TRANSMISSIONS
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/vasu6369/vasu6369/pull/1) in [vasu6369/vasu6369](https://github.com/vasu6369/vasu6369)
-2. 💪 Opened PR [#1](https://github.com/vasu6369/vasu6369/pull/1) in [vasu6369/vasu6369](https://github.com/vasu6369/vasu6369)
+1. 🎉 Merged PR [#2](https://github.com/Assessment-Platform/api-gateway/pull/2) in [Assessment-Platform/api-gateway](https://github.com/Assessment-Platform/api-gateway)
+2. 💪 Opened PR [#2](https://github.com/Assessment-Platform/api-gateway/pull/2) in [Assessment-Platform/api-gateway](https://github.com/Assessment-Platform/api-gateway)
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:content-->
