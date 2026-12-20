@@ -66,8 +66,8 @@
 ## 📡 RECENT TRANSMISSIONS
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/Assessment-Platform/api-gateway/pull/2) in [Assessment-Platform/api-gateway](https://github.com/Assessment-Platform/api-gateway)
-2. 💪 Opened PR [#2](https://github.com/Assessment-Platform/api-gateway/pull/2) in [Assessment-Platform/api-gateway](https://github.com/Assessment-Platform/api-gateway)
+1. 🎉 Merged PR [#2](https://github.com/Assessment-Platform/user-ms/pull/2) in [Assessment-Platform/user-ms](https://github.com/Assessment-Platform/user-ms)
+2. 💪 Opened PR [#2](https://github.com/Assessment-Platform/user-ms/pull/2) in [Assessment-Platform/user-ms](https://github.com/Assessment-Platform/user-ms)
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:content-->
